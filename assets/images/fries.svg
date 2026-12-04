@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0f6"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="fry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="258" rx="95" ry="18" fill="#fbcfe8" opacity="0.7"/>
+  <!-- Crispy Fries -->
+  <g stroke="#d97706" stroke-width="2">
+    <rect x="132" y="64" width="20" height="105" rx="6" transform="rotate(-12 142 116)" fill="url(#fry)"/>
+    <rect x="158" y="48" width="21" height="115" rx="6" transform="rotate(-5 168 105)" fill="url(#fry)"/>
+    <rect x="188" y="40" width="22" height="122" rx="6" fill="url(#fry)"/>
+    <rect x="218" y="50" width="21" height="115" rx="6" transform="rotate(6 228 105)" fill="url(#fry)"/>
+    <rect x="245" y="66" width="20" height="105" rx="6" transform="rotate(14 255 116)" fill="url(#fry)"/>
+    <rect x="145" y="82" width="19" height="92" rx="6" transform="rotate(-7 154 128)" fill="#facc15"/>
+    <rect x="204" y="74" width="20" height="96" rx="6" transform="rotate(3 214 122)" fill="#facc15"/>
+    <rect x="232" y="84" width="19" height="90" rx="6" transform="rotate(9 241 128)" fill="#facc15"/>
+  </g>
+  <!-- Cute Striped Cup -->
+  <path d="M126 138 Q200 156 274 138 L254 250 Q200 264 146 250 Z" fill="#ff3b7f" stroke="#be185d" stroke-width="4"/>
+  <path d="M155 144 L166 254 M200 147 L200 258 M245 144 L234 254" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.88"/>
+  <!-- Cute Heart Label -->
+  <circle cx="200" cy="198" r="24" fill="#fff0f6"/>
+  <path d="M200 212 C200 212 184 200 184 190 C184 184 189 180 194 182 C197 183 200 187 200 187 C200 187 203 183 206 182 C211 180 216 184 216 190 C216 200 200 212 200 212 Z" fill="#ff2e63"/>
+  <!-- Ketchup Bowl -->
+  <ellipse cx="312" cy="238" rx="34" ry="18" fill="#ffffff" stroke="#fda4af" stroke-width="3"/>
+  <ellipse cx="312" cy="235" rx="25" ry="11" fill="#e11d48"/>
+  <text x="64" y="96" font-size="24">✨</text>
+</svg>

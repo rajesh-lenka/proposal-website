@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DO YOU LOVE ME? ❤️😂</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Hearts & Celebration Confetti -->
+  <div id="hearts-bg" class="hearts-bg" aria-hidden="true"></div>
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Simple Top Bar -->
+  <header class="top-bar no-print">
+    <span class="logo">💖 DO YOU LOVE ME?</span>
+    <div class="top-buttons">
+      <button id="top-restart" class="pill-btn hidden" type="button">🔄 Restart</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. LOVE PROPOSAL SCREEN -->
+    <section id="screen-proposal" class="card screen">
+      <img
+        src="assets/images/proposal-couple.jpg"
+        alt="Cute cartoon bear holding a heart"
+        class="cute-img"
+      />
+      <h1>Hey Beautiful! 😘</h1>
+      <p class="question">Do You Love Me? 🥺❤️</p>
+
+      <p id="no-msg" class="funny-msg hidden"></p>
+
+      <div class="proposal-btns">
+        <button id="yes-btn" class="btn btn-yes" type="button">YES ❤️</button>
+        <button id="no-btn" class="btn btn-no" type="button">NO 😏</button>
+      </div>
+    </section>
+
+    <!-- FULL-SCREEN CELEBRATION -->
+    <section id="screen-celebration" class="celebration hidden">
+      <div class="card celebration-box">
+        <img
+          src="assets/images/celebration-couple.jpg"
+          alt="Happy cartoon couple hugging"
+          class="cute-img"
+        />
+        <h2>I KNEW YOU LOVED ME! ❤️😂</h2>
+        <p>Best decision ever! Ready for your date prize? 🥳</p>
+        <button id="go-menu-btn" class="btn btn-primary" type="button">
+          Pick Date Food 🍕➡️
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. RESTAURANT MENU -->
+    <section id="screen-menu" class="screen hidden">
+      <div class="page-head">
+        <h2>Congratulations! You Won a Date With Me! 🍽️</h2>
+        <p>Pick all your favorite food items below 😋</p>
+      </div>
+
+      <div class="menu-layout">
+        <div id="menu-grid" class="menu-grid"></div>
+
+        <aside class="card cart-box">
+          <h3>Your Cart 🛒</h3>
+          <div id="cart-list" class="cart-list"></div>
+          <div class="cart-total">
+            <span>Total Bill:</span>
+            <strong id="total-bill">₹0</strong>
+          </div>
+          <button id="to-payment-btn" class="btn btn-primary full" type="button">
+            Next: Who Will Pay? 💸
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. WHO WILL PAY? -->
+    <section id="screen-payment" class="card screen hidden">
+      <h2>One Important Question! 😂</h2>
+      <p class="question">Who is paying for this date?</p>
+
+      <div class="funny-banner">
+        Madam, please don't order the entire restaurant! 😂
+      </div>
+
+      <div class="pay-grid single-pay">
+        <button class="pay-card selected" type="button" data-pay="You Pay 💳">
+          You Pay 💳
+          <small class="pay-sub">Only option available! 😂❤️</small>
+        </button>
+      </div>
+
+      <div id="pay-summary" class="summary-box">
+        Total Bill: <strong>₹0</strong> — Select who is paying!
+      </div>
+
+      <div class="row-btns">
+        <button id="back-menu-btn" class="btn btn-light" type="button">⬅️ Back</button>
+        <button id="to-booking-btn" class="btn btn-primary" type="button">Next: Date &amp; Time 📅</button>
+      </div>
+    </section>
+
+    <!-- 4. DATE & TIME BOOKING -->
+    <section id="screen-booking" class="card screen hidden">
+      <h2>When Are We Going On Our Date? 🥰</h2>
+
+      <form id="booking-form" class="booking-form">
+        <label>
+          Restaurant Name 🍽️
+          <select id="restaurant-input" required>
+            <option value="">-- Choose a restaurant --</option>
+            <option value="Moonlight Rooftop Café ✨">Moonlight Rooftop Café ✨</option>
+            <option value="The Rose & Candle Bistro 🌹">The Rose &amp; Candle Bistro 🌹</option>
+            <option value="La Bella Pizzeria 🍕">La Bella Pizzeria 🍕</option>
+            <option value="Royal Biryani House 🍛">Royal Biryani House 🍛</option>
+          </select>
+        </label>
+
+        <label>
+          Select Date 📅
+          <input id="date-input" type="date" required />
+        </label>
+
+        <label>
+          Select Time ⏰
+          <select id="time-input" required>
+            <option value="">-- Choose a time --</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="6:00 PM">6:00 PM</option>
+            <option value="8:00 PM">8:00 PM</option>
+          </select>
+        </label>
+
+        <label>
+          Special Date Message 💌
+          <textarea id="message-input" rows="2" placeholder="Write something cute..."></textarea>
+        </label>
+
+        <p id="form-error" class="error-text hidden"></p>
+
+        <div class="row-btns">
+          <button id="back-pay-btn" class="btn btn-light" type="button">⬅️ Back</button>
+          <button class="btn btn-primary" type="submit">Confirm Date 💖</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- 5. FINAL DATE CONFIRMATION -->
+    <section id="screen-confirm" class="card screen hidden">
+      <img
+        src="assets/images/date-couple.svg"
+        alt="Cute cartoon couple on a date"
+        class="cute-img small"
+      />
+      <h2>YOUR DATE IS OFFICIALLY BOOKED! 🎉❤️</h2>
+
+      <div class="invite-details">
+        <p><strong>🍽️ Restaurant:</strong> <span id="out-restaurant"></span></p>
+        <p><strong>📅 Date:</strong> <span id="out-date"></span></p>
+        <p><strong>⏰ Time:</strong> <span id="out-time"></span></p>
+        <p><strong>💸 Who Pays:</strong> <span id="out-payer"></span></p>
+        <p><strong>🍕 Food Items:</strong></p>
+        <ul id="out-food"></ul>
+        <p><strong>💰 Total Bill:</strong> <span id="out-total"></span></p>
+        <p id="out-msg-wrap" class="hidden"><strong>💌 Note:</strong> <span id="out-msg"></span></p>
+      </div>
+
+      <div class="romantic-note">
+        Get ready, Madam! ❤️<br />
+        Wear your prettiest smile.<br />
+        I'm waiting for our special date! 😘
+      </div>
+
+      <p class="demo-note">
+        Demo invitation only — not a real restaurant booking or payment. 💕
+      </p>
+
+      <div class="row-btns center no-print">
+        <button id="print-btn" class="btn btn-primary" type="button">Print / Save 🖨️</button>
+        <button id="restart-btn" class="btn btn-light" type="button">Restart 🔄</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

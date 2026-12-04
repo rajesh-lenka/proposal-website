@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e8ff"/>
+      <stop offset="100%" stop-color="#ffe4ef"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c08552"/>
+      <stop offset="100%" stop-color="#6f4e37"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="264" rx="82" ry="15" fill="#fbcfe8" opacity="0.7"/>
+  <!-- Cute Striped Straw -->
+  <path d="M214 96 L248 26 L266 32 L226 102 Z" fill="#ff3b7f"/>
+  <path d="M222 82 L236 88 M234 58 L248 64 M244 38 L258 44" stroke="#ffffff" stroke-width="5"/>
+  <!-- Tall Glass -->
+  <path d="M144 102 L256 102 L238 258 Q200 268 162 258 Z" fill="rgba(255,255,255,0.85)" stroke="#d8b4fe" stroke-width="4"/>
+  <!-- Coffee Fill -->
+  <path d="M152 122 L248 122 L233 250 Q200 258 167 250 Z" fill="url(#coffee)"/>
+  <!-- Milk Swirl -->
+  <path d="M162 175 Q200 198 242 162 L239 186 Q200 218 165 198 Z" fill="#f5ebe0" opacity="0.65"/>
+  <!-- Whipped Cream -->
+  <path d="M142 106 Q148 76 176 80 Q198 52 222 78 Q254 74 258 106 Q200 118 142 106 Z" fill="#ffffff" stroke="#fbcfe8" stroke-width="2"/>
+  <!-- Chocolate Drizzle on Cream -->
+  <path d="M166 90 Q186 106 200 84 Q216 104 234 90" stroke="#4a2511" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Cute Face on Glass -->
+  <circle cx="184" cy="188" r="4" fill="#2b1236"/>
+  <circle cx="216" cy="188" r="4" fill="#2b1236"/>
+  <path d="M194 196 Q200 203 206 196" stroke="#2b1236" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="86" y="130" font-size="24">🧊</text>
+  <text x="295" y="110" font-size="24">💖</text>
+</svg>

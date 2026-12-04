@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe4ef"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- Plate -->
+  <ellipse cx="200" cy="236" rx="130" ry="28" fill="#ffffff" stroke="#fbcfe8" stroke-width="4"/>
+  <!-- Cake Slice Base -->
+  <path d="M108 134 L276 92 L292 198 L120 232 Z" fill="#5c2c1d" stroke="#3d1b10" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cream Layer -->
+  <path d="M113 176 L283 138 L286 156 L116 194 Z" fill="#ffd6e7"/>
+  <!-- Chocolate Top Frosting -->
+  <path d="M104 134 L224 72 L286 92 L120 152 Z" fill="#3b1910"/>
+  <!-- Glossy Ganache Drips -->
+  <path d="M114 148 Q120 176 132 172 Q142 164 144 144 Q158 178 170 170 Q180 156 184 138 Q202 168 214 156 Q222 142 224 126 L278 104 L274 92 L106 136 Z" fill="#290f08"/>
+  <!-- Fresh Strawberry on Top -->
+  <path d="M204 54 C190 54 184 74 196 92 C202 100 208 100 214 92 C226 74 220 54 204 54 Z" fill="#ff2e63"/>
+  <path d="M192 56 L204 46 L216 56 L204 60 Z" fill="#16a34a"/>
+  <circle cx="200" cy="70" r="1.8" fill="#fde047"/>
+  <circle cx="210" cy="76" r="1.8" fill="#fde047"/>
+  <circle cx="203" cy="84" r="1.8" fill="#fde047"/>
+  <!-- Cute Hearts -->
+  <text x="64" y="100" font-size="24">💖</text>
+  <text x="312" y="120" font-size="24">✨</text>
+</svg>

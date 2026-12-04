@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe6f0"/>
+      <stop offset="100%" stop-color="#fff4db"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <linearGradient id="crust" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e07a22"/>
+      <stop offset="100%" stop-color="#f4a261"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="242" rx="132" ry="28" fill="#f9d5e5"/>
+  <ellipse cx="200" cy="236" rx="124" ry="24" fill="#ffffff" stroke="#fbcfe8" stroke-width="4"/>
+  <!-- Pizza Slice -->
+  <path d="M105 88 Q200 54 295 88 L200 245 Z" fill="url(#cheese)" stroke="#e76f51" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Melted Cheese Drips -->
+  <path d="M148 160 Q144 185 154 190 Q162 184 160 165 Z" fill="#ffd166"/>
+  <path d="M236 168 Q242 192 232 196 Q225 190 227 170 Z" fill="#ffd166"/>
+  <!-- Golden Crust -->
+  <path d="M98 86 Q200 44 302 86 Q312 104 292 110 Q200 72 108 110 Q88 104 98 86 Z" fill="url(#crust)" stroke="#c85a17" stroke-width="3"/>
+  <!-- Pepperoni Slices -->
+  <circle cx="170" cy="126" r="18" fill="#d62828"/>
+  <circle cx="165" cy="122" r="3" fill="#ff9f9f"/>
+  <circle cx="176" cy="130" r="2.5" fill="#ff9f9f"/>
+  <circle cx="228" cy="124" r="17" fill="#d62828"/>
+  <circle cx="224" cy="120" r="3" fill="#ff9f9f"/>
+  <circle cx="200" cy="172" r="16" fill="#d62828"/>
+  <circle cx="195" cy="168" r="2.5" fill="#ff9f9f"/>
+  <!-- Basil Leaves -->
+  <ellipse cx="200" cy="116" rx="11" ry="6" transform="rotate(-25 200 116)" fill="#2a9d8f"/>
+  <ellipse cx="182" cy="154" rx="9" ry="5" transform="rotate(30 182 154)" fill="#2a9d8f"/>
+  <ellipse cx="218" cy="156" rx="10" ry="5" transform="rotate(-20 218 156)" fill="#2a9d8f"/>
+  <!-- Cute Sparkles -->
+  <text x="64" y="92" font-size="26">✨</text>
+  <text x="315" y="198" font-size="26">❤️</text>
+</svg>

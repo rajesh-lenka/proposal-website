@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe0ed"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="260" rx="28" fill="url(#bg)"/>
+  <!-- Floating Hearts -->
+  <text x="144" y="54" font-size="30">💖</text>
+  <text x="58" y="64" font-size="20">✨</text>
+  <text x="242" y="64" font-size="20">💕</text>
+  <!-- Character Left -->
+  <circle cx="96" cy="116" r="34" fill="#ffd6e7" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="85" cy="112" r="4" fill="#3a1c3f"/>
+  <circle cx="107" cy="112" r="4" fill="#3a1c3f"/>
+  <ellipse cx="78" cy="122" rx="6" ry="3.5" fill="#ff758c" opacity="0.6"/>
+  <ellipse cx="114" cy="122" rx="6" ry="3.5" fill="#ff758c" opacity="0.6"/>
+  <path d="M90 124 Q96 131 102 124" stroke="#3a1c3f" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M68 158 Q96 144 124 158 L128 206 L64 206 Z" fill="#ff5e97"/>
+  <!-- Character Right -->
+  <circle cx="224" cy="116" r="34" fill="#e9d5ff" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="213" cy="112" r="4" fill="#3a1c3f"/>
+  <circle cx="235" cy="112" r="4" fill="#3a1c3f"/>
+  <ellipse cx="206" cy="122" rx="6" ry="3.5" fill="#ff758c" opacity="0.6"/>
+  <ellipse cx="242" cy="122" rx="6" ry="3.5" fill="#ff758c" opacity="0.6"/>
+  <path d="M218 124 Q224 131 230 124" stroke="#3a1c3f" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M196 158 Q224 144 252 158 L256 206 L192 206 Z" fill="#9333ea"/>
+  <!-- Café Table & Shared Milkshake with 2 Straws -->
+  <rect x="44" y="198" width="232" height="16" rx="8" fill="#ffffff" stroke="#fbcfe8" stroke-width="3"/>
+  <path d="M142 158 L178 158 L173 198 L147 198 Z" fill="#ff85b3" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M154 158 L122 128 M166 158 L198 128" stroke="#ff2e63" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="160" cy="154" r="11" fill="#ffffff"/>
+  <circle cx="160" cy="144" r="4.5" fill="#e11d48"/>
+</svg>
